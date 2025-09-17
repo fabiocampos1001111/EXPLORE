@@ -1,0 +1,14 @@
+body {background-color: rgba(255, 217, 0, 0.749);
+color: white;
+font-family: "Tagesschrift", system-ui;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 600px;
+margin: 12;}
+
+button {
+    background-color: blueviolet;
+    color: white;
+    font-family: "Tagesschrift", system-ui;
+}
